@@ -1,62 +1,89 @@
 <!DOCTYPE html>
 <html lang="id">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Suhel Edit – Portofolio Editing Foto</title>
-<link rel="stylesheet" href="style.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Suhel | Portfolio Karya</title>
+  <link rel="stylesheet" href="style.css">
 </head>
 <body>
-<header>
-  <div class="logo">Suhel<span>Edit</span></div>
-  <nav><a href="#beranda" data-p="beranda">Beranda</a><a href="#galeri" data-p="galeri">Galeri</a><a href="#kontak" data-p="kontak">Kontak</a></nav>
-</header>
-<main>
+  <header class="navbar">
+    <a class="logo" href="#beranda">SUHEL<span>.</span></a>
+    <nav>
+      <a href="#beranda">Beranda</a>
+      <a href="#galeri">Galeri</a>
+      <a href="#kontak">Kontak</a>
+    </nav>
+  </header>
 
-<section class="page" id="beranda">
-  <div class="hero">
-    <div>
-      <p class="sans" style="color:var(--ac);letter-spacing:.12em;text-transform:uppercase;font-size:.8rem">Jasa &amp; Portofolio Editing Foto</p>
-      <h1>Foto biasa, jadi <em>karya luar biasa.</em></h1>
-      <p>Retouching, color grading, dan manipulasi foto dengan sentuhan artistik. Lihat hasil editan terbaik saya di galeri.</p>
-      <a class="btn" href="#galeri">Lihat Galeri</a><a class="btn o" href="#kontak">Hubungi Saya</a>
-    </div>
-    <div class="ph" id="heroPh"><div class="cap">Sebelum | Sesudah</div></div>
+  <main>
+    <section class="hero" id="beranda">
+      <div class="hero-text">
+        <p class="eyebrow">PORTOFOLIO KARYA</p>
+        <h1>Halo, saya <span>Suhel</span>.</h1>
+        <p class="intro">Selamat datang di tempat saya menampilkan berbagai karya desain dan kreativitas.</p>
+        <a class="primary-btn" href="#galeri">Lihat Karya</a>
+      </div>
+      <div class="hero-art" aria-hidden="true">
+        <div class="circle"></div>
+        <div class="mini-card">Creative<br><strong>Works</strong></div>
+      </div>
+    </section>
+
+    <section class="gallery-section" id="galeri">
+      <div class="section-heading">
+        <p class="eyebrow">PILIHAN KARYA</p>
+        <h2>Galeri Karya</h2>
+        <p>Beberapa desain yang pernah saya buat.</p>
+      </div>
+
+      <div class="filters" aria-label="Filter galeri">
+        <button class="filter active" data-filter="semua">Semua</button>
+        <button class="filter" data-filter="ui">UI Design</button>
+        <button class="filter" data-filter="poster">Poster</button>
+      </div>
+
+      <div class="gallery">
+        <article class="work-card" data-category="ui">
+          <button class="image-button" data-image="images/moneyheng.png" data-title="MoneyHeng — UI Design">
+            <img src="images/moneyheng.png" alt="Desain aplikasi MoneyHeng">
+          </button>
+          <div class="work-info"><div><h3>MoneyHeng</h3><p>UI Design · Aplikasi</p></div><span>01</span></div>
+        </article>
+
+        <article class="work-card" data-category="ui">
+          <button class="image-button" data-image="images/elfaz.png" data-title="ELFAZ.COM — Dashboard">
+            <img src="images/elfaz.png" alt="Desain dashboard ELFAZ.COM">
+          </button>
+          <div class="work-info"><div><h3>ELFAZ.COM</h3><p>UI Design · Dashboard</p></div><span>02</span></div>
+        </article>
+
+        <article class="work-card" data-category="poster">
+          <button class="image-button" data-image="images/mclaren.png" data-title="McLaren — Poster Design">
+            <img src="images/mclaren.png" alt="Poster desain mobil McLaren">
+          </button>
+          <div class="work-info"><div><h3>McLaren</h3><p>Poster · Graphic Design</p></div><span>03</span></div>
+        </article>
+      </div>
+    </section>
+
+    <section class="contact-section" id="kontak">
+      <p class="eyebrow">HUBUNGI SAYA</p>
+      <h2>Punya ide atau ingin bekerja sama?</h2>
+      <p>Silakan hubungi saya melalui media sosial atau email.</p>
+      <a class="primary-btn" href="mailto:emailkamu@example.com">Kirim Email</a>
+      <small>Ganti alamat email di file <b>index.html</b> dengan email kamu.</small>
+    </section>
+  </main>
+
+  <footer>© 2026 Suhel. Dibuat dengan kreativitas.</footer>
+
+  <div class="lightbox" id="lightbox" aria-hidden="true">
+    <button class="close" id="closeLightbox" aria-label="Tutup">×</button>
+    <img id="lightboxImage" src="" alt="">
+    <p id="lightboxTitle"></p>
   </div>
-  <h2>Layanan</h2>
-  <div class="services">
-    <div class="card"><h3>Retouching Potret</h3><p>Kulit natural, detail terjaga, tampilan profesional.</p></div>
-    <div class="card"><h3>Color Grading</h3><p>Warna sinematik atau hangat sesuai karakter fotomu.</p></div>
-    <div class="card"><h3>Manipulasi Foto</h3><p>Komposisi kreatif, ganti latar, dan efek surreal.</p></div>
-    <div class="card"><h3>Edit Produk</h3><p>Foto produk bersih dan menarik untuk toko online.</p></div>
-  </div>
-</section>
 
-<section class="page" id="galeri">
-  <h2>Galeri Karya</h2>
-  <p>Kumpulan hasil editan. Klik foto untuk memperbesar.</p>
-  <div class="filters" id="filters"></div>
-  <div class="grid" id="grid"></div>
-  <div style="margin-top:24px"><label class="btn o" style="display:inline-block;cursor:pointer">+ Tambah fotoku<input type="file" id="up" accept="image/*" multiple hidden></label>
-  <p class="sans" style="font-size:.8rem;margin-top:8px">Foto yang ditambahkan hanya tampil di browser ini. Untuk permanen, ganti isi daftar <code>karya</code> di script.js.</p></div>
-</section>
-
-<section class="page" id="kontak">
-  <h2>Kontak</h2>
-  <p>Punya foto yang ingin diedit? Kirim pesan, saya balas secepatnya.</p>
-  <div class="info"><div><b>Email</b>suhelfawwaz@gmail.com</div><div><b>WhatsApp</b>+62 82314712525</div><div><b>Lokasi</b>Purbalingga, Jawa Tengah</div></div>
-  <form id="f">
-    <label>Nama<input name="n" required></label>
-    <label>Email<input type="email" name="e" required></label>
-    <label>Pesan<textarea name="m" rows="5" required></textarea></label>
-    <div><button class="btn" type="submit">Kirim via Email</button><button class="btn o" type="button" id="wa">Kirim via WhatsApp</button></div>
-  </form>
-</section>
-
-</main>
-<footer>© 2026 SuhelEdit. Semua karya dilindungi hak cipta.</footer>
-<div class="lb" id="lb"><button aria-label="Tutup">×</button><img alt=""><span></span></div>
-
-<script src="script.js"></script>
+  <script src="script.js"></script>
 </body>
 </html>
